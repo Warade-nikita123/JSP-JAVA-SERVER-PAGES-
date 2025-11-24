@@ -1,0 +1,8 @@
+package com.dao;
+
+import com.model.Teacher;
+
+public interface TeacherDAO {
+	int insertTeacher(Teacher teacher);
+
+}

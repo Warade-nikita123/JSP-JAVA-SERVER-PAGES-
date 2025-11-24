@@ -1,0 +1,14 @@
+127.0.0.1 - - [18/Nov/2025:09:08:30 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:08:32 +0530] "GET /TeacherManagement/ HTTP/1.1" 404 774
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:08:33 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:08:40 +0530] "GET /TeacherManagement/teacher.form HTTP/1.1" 404 786
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:08:47 +0530] "GET /TeacherManagement/teacher.html/ HTTP/1.1" 404 791
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:08:56 +0530] "GET /TeacherManagement/teacher.html HTTP/1.1" 200 535
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:08:56 +0530] "GET /TeacherManagement/css/form.css HTTP/1.1" 200 561
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:09:29 +0530] "GET /TeacherManagement/InsertServlet?id=1&name=Kalpesh+Sir&subject=Java&salary=60000 HTTP/1.1" 200 603
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:09:30 +0530] "GET /TeacherManagement/css/table.css HTTP/1.1" 200 392
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:09:55 +0530] "GET /TeacherManagement/InsertServlet?id=2&name=Rupak+sir&subject=English&salary=50000 HTTP/1.1" 200 831
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:09:58 +0530] "GET /TeacherManagement/update.jsp?id=2 HTTP/1.1" 200 563
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:10:06 +0530] "GET /TeacherManagement/UpdateServlet?id=2&name=Rupak+sir&subject=English&salary=40000 HTTP/1.1" 200 833
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:10:28 +0530] "GET /TeacherManagement/InsertServlet?id=2&name=satish&subject=apitude&salary=50000 HTTP/1.1" 200 831
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:09:10:38 +0530] "GET /TeacherManagement/InsertServlet?id=3&name=satish&subject=apitude&salary=50000 HTTP/1.1" 200 1056

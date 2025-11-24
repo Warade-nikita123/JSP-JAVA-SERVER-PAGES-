@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Vehicle Management</title>
+<link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+<h1>VEHICLE MANAGEMENT</h1>
+<form action="InsertServlet" method="get">
+VEHICLE_ID: <input type="text" name="id"> <br>
+MODEL : <input type="text" name="model"> <br>
+BRAND : <input type="text" name="brand"> <br>
+PRICE : <input type="text" name="price"> <br>
+<input type="submit" value="INSERT">
+</form>
+<hr>
+<h1>
+<a href="ReadServlet">READ ALL</a>
+</h1>
+</body>
+</html>

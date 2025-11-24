@@ -1,0 +1,21 @@
+INDEX VERSION 1.4+E:\JAP81\JSP\JSP_PART1\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2572980311.index
+3931342346.index
+4138740648.index
+1776165370.index
+2260940553.index
+3783050424.index
+1388914327.index
+2455477902.index
+3671641351.index
+2778390393.index
+2678919616.index
+2070160097.index
+2100744287.index
+1506976825.index
+3280388874.index
+763929126.index
+2530802075.index
+3865777279.index
+1717677946.index
+1715582990.index

@@ -1,0 +1,13 @@
+package com.dao;
+
+import java.util.List;
+
+import com.model.Vehicle;
+
+public interface VehicleDAO {
+	int insertVehicle(Vehicle vehicle);
+	List<Vehicle> getAllVehicles();
+	int deleteVehicle(int id);
+	Vehicle findVehicleById(int id);
+
+}

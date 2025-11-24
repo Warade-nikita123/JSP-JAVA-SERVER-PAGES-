@@ -1,0 +1,21 @@
+<%@page import="com.model.Vehicle"%>
+<%@page import="java.util.List"%>
+<%@page import="com.dao.VehicleDAOImpl"%>
+<%@page import="com.dao.VehicleDAO"%>
+<%@page import="java.util.Iterator"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Vehicle Details</title>
+</head>
+<body>
+<%
+VehicleDAO dao=new VehicleDAOImpl();
+List<Vehicle> vehicleList=dao.getAllVehicles();
+%>
+
+</body>
+</html>

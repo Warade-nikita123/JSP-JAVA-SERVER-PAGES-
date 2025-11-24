@@ -1,0 +1,11 @@
+package com.dao;
+
+import com.model.Student;
+
+public class StudentDAOImpl {
+	public int insertStudent(Student student) {
+		
+		
+	}
+
+}

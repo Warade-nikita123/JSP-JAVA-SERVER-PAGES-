@@ -1,0 +1,5 @@
+1763182498069	Rename package 'p1'
+1763182543457	Encapsulate field 'id, ...'
+1763182546697	Encapsulate field 'name, ...'
+1763182550209	Encapsulate field 'marks, ...'
+1763183232845	Rename package 'com.bean.Student'

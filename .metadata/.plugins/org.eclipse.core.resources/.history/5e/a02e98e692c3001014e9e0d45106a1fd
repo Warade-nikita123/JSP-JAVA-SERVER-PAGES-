@@ -1,0 +1,79 @@
+package com.dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.model.Vehicle;
+import com.utility.DBUtility;
+
+public class VehicleDAOImpl implements VehicleDAO{
+	
+	public int insertVehicle(Vehicle vehicle) {
+		int noOfRows=0;
+		String sql="INSERT INTO VEHICLE VALUES (?,?,?,?)";
+		try(Connection con=DBUtility.getInstance().getDBConnection();
+				PreparedStatement ps=con.prepareStatement(sql)){
+			ps.setInt(1,vehicle.getVehicle_id());
+			ps.setString(2,vehicle.getModel());
+			ps.setString(3,vehicle.getBrand());
+			ps.setDouble(4,vehicle.getPrice());
+			
+			noOfRows=ps.executeUpdate();
+			
+		}catch(Exception e) {
+			System.err.println("INSERT VEHICLE"+e.getMessage());
+		}
+		return noOfRows;
+	}
+	
+	public List<Vehicle> getAllVehicles(){
+		List<Vehicle> vehiclesList=new ArrayList<Vehicle>();
+		String sql="SELECT * FROM VEHICLE";
+		try (Connection con = DBUtility.getInstance().getDBConnection();
+				PreparedStatement ps = con.prepareStatement(sql)) {
+			ResultSet rs = ps.executeQuery();
+			while (rs.next()) {
+				Vehicle vehicle=new Vehicle(rs.getInt(1),rs.getString(2),rs.getString(3),rs.getDouble(4));
+				vehiclesList.add(vehicle);
+			}
+	}catch(Exception e) {
+		System.err.println("READ ALL VEHICLES"+e.getMessage());
+	}
+		return vehiclesList;
+	}
+	
+	public int deleteVehicle(int id) {
+		int noOfRows=0;
+		String sql="DELETE FROM VEHICLE WHERE vehicle_id=?";
+		try(Connection con=DBUtility.getInstance().getDBConnection();
+				PreparedStatement ps=con.prepareStatement(sql)){
+			ps.setInt(1,id);
+						
+			noOfRows=ps.executeUpdate();
+			
+		}catch(Exception e) {
+			System.err.println("DELETE VEHICLE"+e.getMessage());
+		}
+		return noOfRows;
+	}
+
+	public int findVehicleById(int id) {
+		Vehicle vehicle=null;
+		String sql="SELECT * FROM VEHICLE WHERE vehicle_id=?";
+		try (Connection con = DBUtility.getInstance().getDBConnection();
+				PreparedStatement ps = con.prepareStatement(sql)) {
+			ResultSet rs = ps.executeQuery();
+			while (rs.next()) {
+				Vehicle vehicle=new Vehicle(rs.getInt(1),rs.getString(2),rs.getString(3),rs.getDouble(4));
+				vehiclesList.add(vehicle);
+			}
+	}catch(Exception e) {
+		System.err.println("READ ALL VEHICLES"+e.getMessage());
+	}
+		return vehiclesList;
+	}
+	}
+}

@@ -1,0 +1,29 @@
+package com.dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+
+import com.model.Vehicle;
+import com.utility.DBUtility;
+
+public class VehicleDAOImpl implements VehicleDAO{
+	
+	public int insertVehicle(Vehicle vehicle) {
+		int noOfRows=0;
+		String sql="INSERT INTO VEHICLE VALUES (?,?,?,?)";
+		try(Connection con=DBUtility.getInstance().getDBConnection();
+				PreparedStatement ps=con.prepareStatement(sql)){
+			ps.setInt(1,vehicle.getVehicle_id());
+			ps.setString(2,vehicle.getModel());
+			ps.setString(3,vehicle.getBrand());
+			ps.setDouble(4,vehicle.getPrice());
+			
+			noOfRows=ps.executeUpdate();
+			
+		}catch(Exception e) {
+			System.err.println("INSERT VEHICLE"+e.getMessage());
+		}
+		return noOfRows;
+	}
+
+}

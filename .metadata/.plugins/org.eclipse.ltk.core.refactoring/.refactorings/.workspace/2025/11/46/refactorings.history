@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Copy Project &apos;JSPEL&apos;" description="Copy Project &apos;JSPEL&apos;" destination="E:/JAP81/JSP/JSP_PART1" element="/JSPEL" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="SessionScope" stamp="1763186020052"/>&#x0A;<refactoring comment="Delete resource &apos;SessionScope&apos;" deleteContents="true" description="Delete resource &apos;SessionScope&apos;" element1="/SessionScope" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1763186212552"/>
+</session>
